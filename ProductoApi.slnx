@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="ProductoApi.Api/ProductoApi.Api.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="ProductoAPI.Aplicacion/ProductoAPI.Aplicacion.csproj" />
+    <Project Path="ProductoApi.Dominio/ProductoApi.Dominio.csproj" />
+  </Folder>
+  <Folder Name="/Infraestructura/">
+    <Project Path="ProductoApi.Infraestructura/ProductoApi.Infraestructura.csproj" />
+  </Folder>
+</Solution>
